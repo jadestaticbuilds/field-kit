@@ -9,6 +9,18 @@ try {
 } catch (e) {}
 </script>
 <title>Field Kit</title>
+<meta name="description" content="Field Kit is offline checklists and notes for rides and hikes.">
+<link rel="canonical" href="https://jadestaticbuilds.github.io/field-kit/">
+<meta property="og:title" content="Field Kit">
+<meta property="og:description" content="Field Kit is offline checklists and notes for rides and hikes.">
+<meta property="og:url" content="https://jadestaticbuilds.github.io/field-kit/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://jadestaticbuilds.github.io/logos/field-kit.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Field Kit">
+<meta name="twitter:description" content="Field Kit is offline checklists and notes for rides and hikes.">
+<meta name="twitter:image" content="https://jadestaticbuilds.github.io/logos/field-kit.webp">
+
 <style>
 body{font-family:system-ui,sans-serif;background:#14101f;color:#f2eefc;margin:0;padding:20px 20px calc(20px + env(safe-area-inset-bottom));padding-bottom:34px;padding-bottom:max(34px, calc(20px + env(safe-area-inset-bottom)));max-width:720px}
 h1{font-size:24px} .card{background:#221b38;border:1px solid #3d2f66;border-radius:16px;padding:16px;margin:12px 0}
@@ -115,4 +127,8 @@ function render(){
  document.getElementById('notelist').innerHTML=notes.map((n,i)=>`<li>${esc(n.d)}: ${esc(n.v)} <button class="danger" onclick="delNote(${i})">Delete</button></li>`).join('')||'<li class="small">No notes yet. The trail has not spoken.</li>';
 }
 render();
-</script></body></html>
+</script><!-- Jade Static Builds share button -->
+<style>#jsb-share{position:fixed;right:12px;bottom:max(34px,calc(12px + env(safe-area-inset-bottom,0px)));z-index:2147483000;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid rgba(143,224,179,.55);background:rgba(3,13,9,.82);color:#dcf5e6;font:600 13px/1 system-ui,-apple-system,sans-serif;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}#jsb-share:active{transform:scale(.97)}</style>
+<button id="jsb-share" type="button" aria-label="Share Field Kit"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
+<script>(function(){var b=document.getElementById('jsb-share');if(!b)return;var label=b.querySelector('span');var data={title:"Field Kit",text:"Field Kit is offline checklists and notes for rides and hikes.",url:"https://jadestaticbuilds.github.io/field-kit/"};b.addEventListener('click',function(){function copied(){label.textContent='Link copied';setTimeout(function(){label.textContent='Share';},1800);}function fallback(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(data.url).then(copied).catch(function(){legacy();});}else legacy();}function legacy(){var t=document.createElement('textarea');t.value=data.url;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');copied();}catch(e){}t.remove();}if(navigator.share){navigator.share(data).catch(function(e){if(e&&e.name!=='AbortError')fallback();});}else fallback();});})();</script>
+</body></html>
